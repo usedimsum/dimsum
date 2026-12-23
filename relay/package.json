@@ -1,0 +1,13 @@
+{
+  "name": "dimsum-relay",
+  "version": "1.0.0",
+  "description": "A blind relay for Dimsum: forwards encrypted packets between two friends whose networks block direct connections. Not part of the Dimsum plugin.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "blind-relay": "1.6.1",
+    "hyperdht": "6.37.0"
+  }
+}

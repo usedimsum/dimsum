@@ -1,0 +1,27 @@
+name: Something is broken
+description: Tell us what happened. Two minutes is enough.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Leave out names, addresses, pairing codes and messages you wouldn't show a stranger."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you told your agent, what you expected, and what came back.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: What does Dimsum's check say?
+      description: "Tell your agent: run Dimsum's check. Paste the result here, and read it through first."
+      render: text
+  - type: input
+    id: app
+    attributes:
+      label: Which app and system?
+      placeholder: Claude Code 2.1 on macOS 26
+    validations:
+      required: true

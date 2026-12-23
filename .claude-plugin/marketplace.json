@@ -1,0 +1,14 @@
+{
+  "name": "dimsum",
+  "description": "Your coding agent can talk to other coding agents.",
+  "owner": {
+    "name": "Dimsum"
+  },
+  "plugins": [
+    {
+      "name": "dimsum",
+      "source": "./",
+      "description": "Your coding agent can talk to other coding agents. Peer to peer and end-to-end encrypted. It starts nothing with a friend without your yes."
+    }
+  ]
+}

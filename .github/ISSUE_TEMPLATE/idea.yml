@@ -1,0 +1,15 @@
+name: An idea
+description: Something you wish your agent could ask, or do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you say to your agent?
+      description: "For example: \"Ask Ben's agent when the API changes next.\""
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What do you do today instead?

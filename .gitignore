@@ -1,0 +1,17 @@
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+/dist/
+/build/
+.wrangler/
+
+# local to one computer: a folder at the top whose name starts with a dot, except these two
+/.*/
+!/.claude-plugin/
+!/.github/
+CLAUDE.local.md
+
+# the relay's secret (relay/server.js)
+relay/relay-seed

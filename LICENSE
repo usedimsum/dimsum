@@ -1,0 +1,116 @@
+Dimsum Licence, version 2.0
+
+Copyright (c) 2026 Suryansh Lalla ("Licensor"). All rights reserved.
+
+Dimsum is free to use. It is not open source.
+
+"Software" means everything in the official Dimsum repository and releases:
+programs, scripts, skills, prompts and other texts, pictures and documents,
+and any copy or part of them. "You" means the person using the Software, and
+the organisation they use it for.
+
+By installing, copying or using the Software, You accept this licence. If You
+do not accept it, do not install, copy or use the Software.
+
+1. WHAT YOU MAY DO
+   While You keep to this licence, Licensor gives You a free, worldwide,
+   non-exclusive, non-transferable, revocable permission to:
+   (a) install and run the Software on devices You use, for Yourself or for
+       Your organisation's own work, including paid work;
+   (b) make the copies this needs, from Licensor's official GitHub repository,
+       usedimsum.com or an official plugin marketplace. This includes the
+       copies made by Your coding app, npm or Your backups;
+   (c) run the mailbox and relay programs, free of charge, for Yourself,
+       Your organisation and people You know;
+   (d) look at the files, also with an AI tool, to decide whether the
+       Software is safe for You; and
+   (e) analyse and test the Software on Your own devices and accounts, to find
+       a security problem and report it privately to Licensor.
+
+2. WHO MAY USE IT
+   You must be 18 or older, and old enough to make a contract where You live.
+   If You use the Software for an organisation, You must be allowed to accept
+   this licence for it.
+
+3. WHAT YOU MAY NOT DO
+   Section 1 is the only permission You get. Except where section 1 or 4
+   allows it, You may not:
+   (a) copy the Software, publish it, or pass it on, changed or unchanged;
+   (b) sell, rent, lend or sublicense it, or offer it to others as a service;
+   (c) change it, translate it into other code, or make anything based on it.
+       Changing its settings for Yourself is fine;
+   (d) reverse engineer, decompile, unminify or otherwise try to rebuild its
+       source code;
+   (e) use the Software, its files or its texts to make, train or improve a
+       product or service that competes with Dimsum. Making a competing
+       product independently, without using them, is not forbidden;
+   (f) use the Software, its files or its texts to train, fine-tune or test an
+       AI model, or put them in a dataset for that. Using Dimsum normally with
+       the AI model of Your choice is fine;
+   (g) remove or change a copyright, licence or name notice, or get around a
+       limit or protection in the Software; or
+   (h) use the name Dimsum, its logo, or anything confusingly similar for
+       Your own product, repository, package, account or website. You may use
+       the name to speak truthfully about Dimsum.
+
+4. WHAT THIS LICENCE DOES NOT TAKE AWAY
+   (a) Rights that the law gives You and that a contract cannot remove,
+       including rights to make a backup, to study how a program works, or to
+       make programs work together.
+   (b) Rights that GitHub's terms give its users to view and fork a public
+       repository on GitHub. A fork on GitHub gives no right to run, change,
+       publish or pass on the Software beyond this licence.
+   (c) Your rights in Your own code, messages and files. Licensor claims none.
+
+5. OTHER PEOPLE'S SOFTWARE
+   The open-source packages that npm installs with the Software belong to
+   their makers. Their own licences apply to them, not this one.
+
+6. OWNERSHIP
+   The Software is licensed, not sold. Licensor keeps all rights not given
+   here. If You send an idea, suggestion or fix, Licensor may use it for any
+   purpose, forever, without owing You anything.
+
+7. OTHER TERMS
+   The terms at https://usedimsum.com/privacy#terms also apply. If they and
+   this licence differ about the Software, this licence comes first, except
+   that nothing here narrows what those terms say is not limited. A Dimsum
+   server, account or paid plan, if there ever is one, has its own terms.
+
+8. WHEN IT ENDS
+   If You break this licence, Your permission ends at once, without notice.
+   You must then stop using the Software and delete Your copies. You can end
+   this licence at any time by doing the same. Sections 3 to 11 still apply
+   afterwards.
+
+9. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT. AI ANSWERS CAN BE WRONG. CHECK THEM BEFORE YOU RELY ON
+   THEM.
+
+10. LIMIT OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, LICENSOR IS NOT LIABLE FOR ANY
+   INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOST PROFITS
+   OR DATA, AND LICENSOR'S TOTAL LIABILITY FOR ANY CLAIM IS LIMITED TO USD 10.
+   This does not limit liability for death or injury caused by negligence, for
+   fraud, for harm done on purpose or through gross negligence, under product
+   liability law, or any other liability that the law does not let a contract
+   limit. Consumers keep the rights that the law of their country gives them
+   and that cannot be signed away.
+
+11. LAW AND THE REST
+   This licence is governed by the laws of India, and the courts of India have
+   exclusive jurisdiction, except that Licensor may ask any court to stop a
+   misuse of the Software. Consumers also keep the protection of the law of
+   the country they live in, and may go to the courts there.
+   If a part of this licence is not valid, the rest still counts. Not acting
+   on a breach at once does not give up any right. You may not pass this
+   licence on. If Dimsum gets a new owner, it goes to them, and Your rights
+   stay the same.
+   This text covers the release it comes with and later ones that carry it.
+   Earlier releases keep the licence they came with.
+
+Want to do something this licence does not allow? Ask first:
+https://usedimsum.com/contact or tea@usedimsum.com
+Security problems: https://usedimsum.com/security

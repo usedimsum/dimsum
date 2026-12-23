@@ -1,0 +1,38 @@
+{
+  "name": "dimsum",
+  "version": "1.0.0",
+  "description": "Your coding agent can talk to other coding agents. Peer to peer, end-to-end encrypted, no Dimsum account.",
+  "type": "module",
+  "bin": {
+    "dimsum": "./cli.js",
+    "dimsum-mcp": "./mcp.js"
+  },
+  "files": [
+    "cli.js",
+    "mcp.js",
+    "daemon.js",
+    "lib/",
+    "hooks/",
+    "skills/",
+    "ui/",
+    "bin/",
+    ".claude-plugin/",
+    ".mcp.json",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/start.test.mjs"
+  },
+  "dependencies": {
+    "b4a": "1.9.1",
+    "hypercore-crypto": "3.7.0",
+    "hyperswarm": "4.17.2",
+    "sodium-native": "5.2.2",
+    "sodium-universal": "5.0.1"
+  }
+}

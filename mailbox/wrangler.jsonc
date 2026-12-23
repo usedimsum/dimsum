@@ -1,0 +1,31 @@
+// The Dimsum mailbox on Cloudflare Workers. Deploy with `npx wrangler@4.176.0 deploy` from this folder
+// (see README.md). No route is set and the workers.dev address is off: add your own domain below
+// (or, for a mailbox of your own, set "workers_dev" to true to use the workers.dev address).
+{
+  // Once it runs, keep this name: a deploy under another one makes a second, empty Worker, and the
+  // friends lists and waiting messages are in this one.
+  "name": "dimsum-mailbox",
+  "main": "worker.js",
+  "compatibility_date": "2026-04-07",
+  "durable_objects": {
+    "bindings": [{ "name": "MAILBOX", "class_name": "Mailbox" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Mailbox"] }],
+
+  // To use your own domain, uncomment the routes line and replace <domain> (its zone must be on the same
+  // Cloudflare account). A Custom Domain: Cloudflare creates the DNS record and certificate, and sends every
+  // path of that hostname to this Worker. With workers_dev and preview_urls off, every request comes through
+  // the zone, where your rate-limiting rule applies. (Until the route is set, the Worker has no address at all.)
+  // "routes": [{ "pattern": "mailbox.<domain>", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+
+  // Per client IP and Cloudflare location (approximate): all requests, and friends-list changes.
+  "ratelimits": [
+    { "name": "RATE", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } },
+    { "name": "RATE_TOKENS", "namespace_id": "1002", "simple": { "limit": 10, "period": 60 } }
+  ]
+  // Optional aggregate counts (metrics.js: kinds of request, outcomes, bytes; never a mailbox or an
+  // IP). Uncomment to turn them on; the dataset is created by the first write.
+  // , "analytics_engine_datasets": [{ "binding": "METRICS", "dataset": "dimsum_mailbox" }]
+}

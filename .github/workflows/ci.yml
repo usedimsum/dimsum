@@ -1,7 +1,7 @@
 name: CI
 
 # What this repository holds is built from Dimsum's own source, which is tested in full before each release.
-# Here: the released files install from the lockfile, start on each system, and their packages have no known holes.
+# Here: the released files start on each system, with nothing installed: what they need is inside them.
 on:
   push:
     branches: [main]
@@ -32,6 +32,4 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
-      - run: npm ci --ignore-scripts
       - run: npm test
-      - run: npm audit --omit=dev --audit-level=high

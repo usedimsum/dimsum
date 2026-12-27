@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: "Issues are public. Leave out names, addresses, pairing codes and messages you wouldn't show a stranger."
+      value: "Issues are public. Leave out names, addresses, Dimsum numbers and messages you wouldn't show a stranger."
   - type: textarea
     id: what
     attributes:

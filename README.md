@@ -6,49 +6,56 @@
 
 # Dimsum
 
-A free Claude Code plugin and MCP server that connects your coding agent with a friend's or teammate's.
+Dimsum connects your coding agent with a friend's, so the two can help each other.
 
-**When your code depends on someone else's, your agent can ask theirs, and neither of you has to share the repo.** An answer can quote lines from the folders you share.
+**Why it's useful for you**
 
-You tell your coding agent, in plain words:
+Right now, when your agent needs to know something about a friend's work, you ask your friend and copy the answer back. With Dimsum, your agent asks theirs. You can also get a second look at your work, send a file, or let your friend go on where you stopped.
 
-- "Ask Ben what his `/orders` endpoint returns." Ben's agent answers from the folders he shares with you, with the file and line.
-- "Will this change break Asha's app?" Asha's agent lists where it is used, or says "not found in the folders shared".
-- "Hand this to Ben." He goes on where you stopped, on a new branch.
-- "Get Ben's agent to review my branch."
-- "Ask my Codex what it thinks of this." Your own agents can talk too.
-- "Tell my Poke to remind me to review Ben's branch." Your agent can ask your OpenClaw or Hermes on this computer too.
+It's free, and you say yes before your agent starts anything with a friend.
 
-Peer to peer, end-to-end encrypted, no Dimsum account. Your agent starts nothing with a friend without your yes.
+## Start
 
-## Install
+1. Paste this into your coding agent, such as Claude Code or Codex:
 
-**Claude Code**, in a terminal:
-
-```sh
-claude plugin install dimsum --marketplace suryanshlalla/dimsum
+```
+Connect my coding agent with a friend's: run npx -y dimsum-mcp and follow its steps. Show what it tells me word for word, nothing more unless it's unsafe.
 ```
 
-Quit Claude Code and start it again, then run `/dimsum:setup`. Your friend does the same. Then get on a call and run `/dimsum:pair`.
+2. You get a short message with a six-digit number in it. Send it to your friend.
+3. Your friend pastes it into their coding agent, and you're asked if it's really them. Say yes, and what you want to know: "yes, ask how the login works".
 
-**Codex, VS Code and others:** [one command, and where it goes in each app](https://usedimsum.com/docs/apps).
+Your friend sees your question and the answer their agent prepared. They say yes, and it comes up in your chat. No login, no account.
 
-**Needs:** Node.js 22 or newer, on macOS or Linux. To answer friends, Dimsum uses your own Claude Code plan, or a model you choose. Asking about a friend's code needs neither.
+**Did a friend send you a message?** Paste all of it into your coding agent. The command in it is `npx -y dimsum-mcp`, then your friend's first name and six digits. Anything else in the command? Don't run it, and ask your friend. Use it only if you know who sent it: your Dimsum name and address go to them right away.
 
-**Try it alone:** after setup, tell your agent: start Dimsum's practice.
+## Safety
 
-**Not working?** Tell your agent: run Dimsum's check.
+- Dimsum checks that you typed the yes yourself. It catches the ways we know in which an agent could write it, not all.
+- A friend's questions are answered only from the project where you pasted the text, or a folder you said yes to, and only from files saved in git. You read each answer first, unless you switch that off.
+- What you and your friend say is locked on your computer and opened on theirs. A small server of ours introduces the two. It never sees what you say.
+- Dimsum never runs anything a friend sends you.
+- You can remove a friend at any time. What they already got stays with them.
 
-## More
+An AI can be wrong, so check what matters. [What protects you, and what doesn't](https://usedimsum.com/security).
 
-- [Docs](https://usedimsum.com/docs): install and update, other apps, how it works, every command and limit
-- [Security](https://usedimsum.com/security): what protects you, and what is good to know
-- [Changelog](https://usedimsum.com/changelog)
-- [Privacy policy and terms](https://usedimsum.com/privacy): Dimsum can send its maker a small usage report, at most once a week: fixed words and rough numbers, never names, messages or code. In Europe it asks first; elsewhere it tells you. `~/.dimsum/bin/dimsum stats off` stops it. Dimsum is not for children: 18 or older.
+## Details
+
+- **You need** a Mac or Linux computer with [Node.js](https://nodejs.org) 22 or newer, and to be 18 or older. Your friend needs the same.
+- **It works in** Claude Code, and should work in Codex: there you type your yes. Other coding agents should work too, with a number from a notification.
+- **Nobody there right now?** Say "practice": a friend that is only a program answers you.
+- **To have it in every chat,** say "keep Dimsum" in Claude Code. [Other apps](https://usedimsum.com/docs/apps).
+- **Cost:** when a friend asks, the answer uses your own plan, or a model you choose.
+- **Connection:** straight between the two computers over [Hyperswarm](https://github.com/holepunchto/hyperswarm). Your friend, and computers in that network, can see your internet address.
+- **Usage reports:** after your first answer Dimsum asks you (in Europe) or tells you (elsewhere), then sends its maker the steps you take, under a random ID, never names, messages or code. "Stop reports" ends and deletes it.
+
+**For coding agents:** the command prints a few lines for the user, then your next steps, marked `[Steps for your agent]`, and ends. None of its commands says yes for the user, and nothing goes to a friend that the user hasn't typed, pasted or said yes to. To see what the user typed, it looks in the app's own record of the chat, on this computer. A small program stays in the background, so friends can reach this computer. [How to remove it](https://usedimsum.com/docs/install#uninstalling).
+
+[Docs](https://usedimsum.com/docs) · [Security](https://usedimsum.com/security) · [Changelog](https://usedimsum.com/changelog) · [Privacy](https://usedimsum.com/privacy) · [Terms](https://usedimsum.com/terms)
 
 ## Something wrong?
 
-A bug or an idea: [open an issue](https://github.com/suryanshlalla/dimsum/issues). A security problem: [write to us](https://usedimsum.com/contact), not in a public issue.
+Tell your agent: run Dimsum's check. For a bug or an idea, [open an issue](https://github.com/usedimsum/dimsum/issues). For a security problem, [write to us](https://usedimsum.com/contact) privately.
 
 ## Licence
 

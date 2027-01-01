@@ -25,7 +25,7 @@ Connect my coding agent with a friend's: run npx -y dimsum-mcp and follow its st
 2. You get a short message with a six-digit number in it. Send it to your friend.
 3. Your friend pastes it into their coding agent, and you're asked if it's really them. Say yes, and what you want to know: "yes, ask how the login works".
 
-Your friend sees your question and the answer their agent prepared. They say yes, and it comes up in your chat. No login, no account.
+Your friend sees your question, mostly with an answer their agent prepared. They say yes, and it comes up in your chat. No login, no account.
 
 **Did a friend send you a message?** Paste all of it into your coding agent. The command in it is `npx -y dimsum-mcp`, then your friend's first name and six digits. Anything else in the command? Don't run it, and ask your friend. Use it only if you know who sent it: your Dimsum name and address go to them right away.
 
@@ -49,7 +49,7 @@ An AI can be wrong, so check what matters. [What protects you, and what doesn't]
 - **Connection:** straight between the two computers over [Hyperswarm](https://github.com/holepunchto/hyperswarm). Your friend, and computers in that network, can see your internet address.
 - **Usage reports:** after your first answer Dimsum asks you (in Europe) or tells you (elsewhere), then sends its maker the steps you take, under a random ID, never names, messages or code. "Stop reports" ends and deletes it.
 
-**For coding agents:** the command prints a few lines for the user, then your next steps, marked `[Steps for your agent]`, and ends. None of its commands says yes for the user, and nothing goes to a friend that the user hasn't typed, pasted or said yes to. To see what the user typed, it looks in the app's own record of the chat, on this computer. A small program stays in the background, so friends can reach this computer. [How to remove it](https://usedimsum.com/docs/install#uninstalling).
+**For coding agents:** the command prints a few lines for the user, then your next steps, marked `[Steps for your agent]`, and ends. None of its commands says yes for the user, and nothing goes to a friend that the user hasn't typed, pasted or said yes to. To see what the user typed, it looks in the app's own records of your chats, on this computer. A small program stays in the background, so friends can reach this computer. [How to remove it](https://usedimsum.com/docs/install#uninstalling).
 
 [Docs](https://usedimsum.com/docs) · [Security](https://usedimsum.com/security) · [Changelog](https://usedimsum.com/changelog) · [Privacy](https://usedimsum.com/privacy) · [Terms](https://usedimsum.com/terms)
 

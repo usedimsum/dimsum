@@ -20,7 +20,8 @@ const env = {
 }
 fs.writeFileSync(path.join(home, '.gitconfig'), '[user]\n\tname = Tester\n')
 fs.mkdirSync(env.DIMSUM_HOME, { mode: 0o700 })
-fs.writeFileSync(path.join(env.DIMSUM_HOME, 'config.json'), JSON.stringify({ uiPort: 20000 + Math.floor(Math.random() * 12000), notify: false }))
+// Below the ports of the other tests (ports.mjs), which a release doesn't have.
+fs.writeFileSync(path.join(env.DIMSUM_HOME, 'config.json'), JSON.stringify({ uiPort: 12000 + Math.floor(Math.random() * 8000), notify: false }))
 // spawn, not spawnSync: the network above runs in this process, and the program may need it.
 const run = (file, args = [], input = '') => start(process.execPath, [path.join(ROOT, file), ...args], input)
 const start = (program, args, input = '') => new Promise(resolve => {

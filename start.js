@@ -8,12 +8,14 @@
 //   ... answer                       looks up what the person typed under Dimsum's question
 //   ... answer 4711                  the same where Dimsum can't read the chat: a number that only their screen showed
 //   ... change, ask                  show them a text the agent wrote into a file that Dimsum named
+//   ... send                         the same for files and words to a friend: that file says which. What they didn't order is shown first
 //   ... keep                         puts Dimsum into their app, once they typed that they want it
 //   ... serve                        Dimsum's tools as an MCP server, for an app's settings
 //
 // What it prints is for the person. The steps marked "[Steps for your agent]" name which of these commands comes next.
-// They never ask an agent to read or send a file. No command can say yes for the person: Dimsum looks up what they typed,
-// in the app's own record of the chat on this computer. Nothing from a project goes to anybody before that.
+// They ask an agent to send a file only when the person wants one to go. No command can say yes for the person: Dimsum looks
+// up what they typed, in the app's own record of the chat on this computer. Nothing goes to anybody before that. "Send plan.md
+// to Ben", typed by the person, is a yes to just that file.
 //
 // The first run makes a folder, ~/.dimsum, and starts a small program in the background (daemon.js), which holds the line
 // to friends. It changes no settings and no project, and after a restart of the computer it doesn't start by itself.

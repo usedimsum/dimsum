@@ -1,11 +1,12 @@
 {
   "name": "dimsum",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Your coding agent can talk to other coding agents. Connect it with a friend's to ask questions, get a review, send files or hand over work. It starts nothing with a friend without your yes.",
   "author": { "name": "Suryansh Lalla" },
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://github.com/usedimsum/dimsum",
   "repository": "https://github.com/usedimsum/dimsum",
   "privacyPolicyUrl": "https://usedimsum.com/privacy",
-  "keywords": ["agents", "mcp", "peer-to-peer", "collaboration"]
+  "keywords": ["agents", "mcp", "peer-to-peer", "collaboration"],
+  "mcpServers": { "dimsum": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/mcp.js"] } }
 }
